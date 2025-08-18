@@ -30,7 +30,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
       ),
-      home: const MyHomePage(title: 'Mi primer flutter bro xd'),
+      home: const MyHomePage(title: 'Mi primer flutter bro xd omg, ya lo edite'),
     );
   }
 }
